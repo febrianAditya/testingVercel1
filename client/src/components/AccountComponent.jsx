@@ -16,5 +16,10 @@ export function AccountComponent() {
         })
   }, []);
 
-  return <h1>{name}</h1>;
+    return (
+        <>
+            <h1>This Is Account Page</h1>
+            <h1>{name}</h1>
+        </>
+    )
 }
